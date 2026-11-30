@@ -2,7 +2,7 @@
   "$schema": "https://github.com",
   "logo": {
     "type": "kitty",
-    "source": "/home/lavi/.config/fastfetch/no-bg.gif",
+    "source": "caminho-do-gif",
     "animationFrame": 0,
     "width": 28,
     "height": 9,

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://github.com",
+  "logo": {
+    "type": "kitty",
+    "source": "/home/lavi/.config/fastfetch/no-bg.gif",
+    "animationFrame": 0,
+    "width": 28,
+    "height": 9,
+    "padding": {
+      "top": 1,
+      "right": 2
+    }
+  },
+  "display": {
+    "color": {
+      "keys": "magenta",      // Cor dos nomes das categorias (OS, Kernel, CPU...)
+      "title": "cyan",        // Cor do título no topo (usuario@computador)
+      "output": "white",      // Cor do texto com as informações do sistema
+      "separator": "yellow"   // Cor dos dois pontos (:) que separam chave e valor
+    }
+  },
+  "modules": [
+    "break",
+    "title",
+    "os",
+    "host",
+    "shell",
+    "de",
+    "terminal",
+    "swap"
+  ]
+}
+
